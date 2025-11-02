@@ -3,9 +3,8 @@ import { MapContainer, TileLayer, Polyline, Marker, useMapEvents } from 'react-l
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import axios from 'axios';
-import { useGPS } from '../../hooks/useGPS';
+import{ useGPS } from 'src/hooks/useGPS';
 import PathEditor from './PathEditor';
-delete L.Icon.Default.prototype._getIconUrl;
 L.Icon.Default.mergeOptions({
   iconRetinaUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/images/marker-icon-2x.png',
   iconUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/images/marker-icon.png',
